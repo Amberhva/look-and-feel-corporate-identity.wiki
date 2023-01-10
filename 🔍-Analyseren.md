@@ -1,0 +1,5 @@
+## 📚 Opdracht
+In deze sprint heb ik voordat ik aan dit project begon, samen met mijn klasgenoten die ook de oba als opdrachtgever hebben, een living styleguide gemaakt. Hierin hebben we alle informatie over de huisstijl van de oba verwerkt. Nadat we feedback hebben gekregen op onze living styleguide en de feedback ook hebben verwerkt, zijn we individueel aan de slag gegaan met look-and-feel-corporate-identity om de huisstijl toe te passen op je website.
+
+## 🔍 Analyse
+Voordat ik ben begonnen met de opdracht, heb ik de instructions doorgenomen in de README van de repository corporate identity. Ik heb dezelfde user story gekozen als van de vorige sprint. Dit heb ik gedaan omdat ik nog niet verwerkte feedback had van de opdrachtgever en ik graag verder wilde met de user story. Nadat ik alles had doorgenomen, ben ik door gegaan naar de ontwerpfase.
