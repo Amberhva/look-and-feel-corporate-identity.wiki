@@ -6,8 +6,21 @@ Deze sprint heb ik vooral gewerkt aan het verwerken van de feedback van de opdra
 
 Ik heb dit keer de juiste fonts toegevoegd die de oba ook gebruikt op hun huidige website. Dit staat ook zo vermeld in hun styleguide dat ze deze fonts willen gebruiken. De fonts die ze gebruiken is Avenir Roman, Avenir Medium en Avenir Black. Ik heb nooit eerder fonts gedownload en daarnaartoe moeten linken in mijn css, ik importeerde ze voorgeen dus dit was voor mij nieuw. Ik heb de fonts gedownload van een website en in een folder gestopt binnen mijn look-and-feel-corporate-identity folder. Daarna heb ik in mijn style.css de fonts 'aangeroepen' waardoor ik ze kon gebruiken in het project. Hieronder een voorbeeld:
 ````css
+/* Fonts being used by the oba */
+@font-face {
+    font-family: AvenirRoman;
+    src: url(../font/Avenir-roman.ttf);
+}
 
-```
+@font-face {
+    font-family: AvenirMedium;
+    src: url(../font/Avenir-medium.ttf);
+}
+
+@font-face {
+    font-family: AvenirBlack;
+    src: url(../font/Avenir\ -black.ttf);
+}
 
 Deze sprint zat ik erg vast met het mijn ontwerp en mijn website. Ik was er niet meer tevreden over waardoor ik in een knoop terecht kwam en geen inspiratie meer had. Ik had een soort frontender-block gekregen in m'n hoofd. Ik had al met Koop besloten om helemaal opnieuw te gaan beginnen, zodat ik ook als eerste stap, begin met bouwen voor de mobiel in plaats van de desktop. Ik heb dan ook het besluit genomen om dit project ook even te laten voor wat het was en te beginnen met bedenken wat ik nou wil voor het nieuwe ontwerp.
 
